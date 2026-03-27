@@ -70,10 +70,10 @@
 
 ## 🤝 Connect With Me
 <p>
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">LinkedIn</a> |
-<a href="mailto:yourmail@gmail.com">Email</a>
+<a href="http://linkedin.com/in/praveen91">LinkedIn</a> |
+<a href="mailto:1593praveenm@gmail.com">Email</a>
 </p>
 
 ---
 
-⭐️ From [Praveen Mishra](https://github.com/YOUR_USERNAME)
+⭐️ From [Praveen Mishra](https://github.com/Praveen915)
